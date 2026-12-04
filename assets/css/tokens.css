@@ -1,0 +1,21 @@
+:root {
+  color-scheme: light;
+  --color-brand: #294638;
+  --color-brand-deep: #182e25;
+  --color-accent: #628052;
+  --color-sage: #91aa7c;
+  --color-sage-light: #dce5d3;
+  --color-text: #20231f;
+  --color-muted: #687069;
+  --color-bg: #f8f7f2;
+  --color-surface: #fffefa;
+  --color-line: #e3e2da;
+  --font-sans: "Manrope", "Avenir Next", system-ui, sans-serif;
+  --font-display: Georgia, "Times New Roman", serif;
+  --page-width: 1200px;
+  --page-gutter: clamp(1.25rem, 5vw, 5rem);
+  --radius-sm: 12px;
+  --radius-md: 20px;
+  --radius-lg: 30px;
+  --shadow-soft: 0 22px 60px rgb(23 37 28 / 10%);
+}

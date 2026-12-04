@@ -1,0 +1,9 @@
+{
+  "categories": [
+    { "id": "ritratti", "title": "Ritratti", "description": "Persone, emozioni, autenticità.", "placeholder": "linear-gradient(145deg, #d5d2c5, #718174)", "images": [] },
+    { "id": "eventi", "title": "Eventi", "description": "Storie di momenti speciali.", "placeholder": "linear-gradient(145deg, #c9bba7, #596a59)", "images": [] },
+    { "id": "bambini", "title": "Bambini", "description": "Spontaneità e sguardi sinceri.", "placeholder": "linear-gradient(145deg, #d8c9ae, #8b816b)", "images": [] },
+    { "id": "cerimonie", "title": "Cerimonie", "description": "Una giornata da ricordare per sempre.", "placeholder": "linear-gradient(145deg, #d7cfc1, #7b796b)", "images": [] }
+  ],
+  "note": "Le immagini sono intenzionalmente assenti: aggiungere solo foto autorizzate con miniature e alt text approvati. Gli album Amazon Photos forniti sono link esterni da verificare, non sorgenti di URL immagine."
+}
