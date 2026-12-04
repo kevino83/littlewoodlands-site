@@ -1,5 +1,6 @@
-# Markdown documentation
-*.md
+# Markdown files uploaded by mistake
+/README.md
+/PROJECT_SPEC.md
 
 # Archive files
 Archivio.zip
